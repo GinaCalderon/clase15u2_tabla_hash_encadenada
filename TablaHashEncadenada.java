@@ -1,3 +1,5 @@
+import java.util.Locale;
+
 public class TablaHashEncadenada {
     private NodoHash[] tabla;
     private int capacidad;
@@ -65,6 +67,6 @@ public class TablaHashEncadenada {
             }
             System.out.println(sb.toString());
         }
-        System.out.println("Elementos: " + cantidadElementos + " | Factor de carga lambda: " + String.format("%.2f", calcularFactorCarga()));
+        System.out.println("Elementos: " + cantidadElementos + " | Factor de carga lambda: " + String.format(Locale.US, "%.2f", calcularFactorCarga()));
     }
 }

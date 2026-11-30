@@ -2,7 +2,9 @@
 
 **Institución:** Escuela Superior Politécnica Agropecuaria de Manabí Manuel Félix López (ESPAM MFL)  
 **Carrera:** Desarrollo de Software (Modalidad en Línea)  
-**Asignatura:** Estructuras de Datos y Algoritmos (`CDS-0202`) — Sesión 15 (`01/12/2026`)  
+**Asignatura:** Estructuras de Datos y Algoritmos (`CDS-0202`) — Sesión 15 (`01/12/2026` • `17:00 – 20:00`)  
+**Metodología / Técnica:** `CLASES MAGISTRALES` • `PRESENTACIONES DEL PROFESOR`  
+**Herramientas / Escenarios SGA:** Moodle ESPAM, Teams, VS Code / IntelliJ IDEA, JDK 17 • AULA VIRTUAL / PLATAFORMA LMS • ENTORNOS VIRTUALES DE COLABORACIÓN Y VIDEOCONFERENCIA  
 **Docente:** Ing. Luiggi Alexander Jalca Saltos
 
 ---
